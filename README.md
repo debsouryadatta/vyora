@@ -1,22 +1,39 @@
 # 🎯 Vyora
 
-> AI-powered sponsorship intelligence for YouTube creators
+> **AI-powered sponsorship intelligence for YouTube creators**
+
+Enter your YouTube channel → Get insights on sponsorship rates, brand matches, and market positioning.
+
+## Architecture
+
+![Vyora Architecture](public/image.png)
 
 ## How It Works
 
-1. **User Input** → Enter your YouTube channel name
-2. **Channel Data** → Apify fetches channel information
-3. **Smart Search** → OpenAI generates relevant YT search queries for your niche
-4. **Data Pipeline** → Nexla ingests videos/channel data and stores in Supabase
-5. **AI Analysis** → Fetches data from Supabase and provides:
-   - Sponsorship rate estimation
-   - Brand sponsor matches (from YT descriptions & transcripts)
-   - Channel insights
+| Step | Process | Description |
+|------|---------|-------------|
+| 1 | **Input** | User enters YouTube channel name |
+| 2 | **Fetch Channel** | Apify scrapes channel metadata |
+| 3 | **Generate Queries** | OpenAI creates niche-relevant YT search queries |
+| 4 | **Ingest Data** | Nexla pipelines video/channel data → Supabase |
+| 5 | **AI Analysis** | Analyze data for rate estimation, sponsor detection & insights |
+
+## Features
+
+- 💰 **Rate Estimation** — AI-calculated sponsorship rates based on your metrics
+- 🔍 **Sponsor Detection** — Extract brand mentions from descriptions & transcripts  
+- 📊 **Channel Insights** — Engagement analysis & market positioning
 
 ## Tech Stack
 
-- **Frontend:** Next.js
-- **Data Scraping:** Apify
-- **Data Pipeline:** Nexla
-- **Database:** Supabase
-- **AI:** OpenAI
+| Component | Technology |
+|-----------|------------|
+| Frontend | Next.js |
+| Scraping | Apify |
+| Pipeline | Nexla |
+| Database | Supabase |
+| AI | OpenAI |
+
+---
+
+<p align="center">Built for the Creator Economy</p>
